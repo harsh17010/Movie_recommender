@@ -116,7 +116,7 @@ def recommend_movies(user_id, n=10):
 
 
 # 5. Design the application UI
-st.title("ShudoACine")
+st.title("ShudoACineAnna")
 st.write(
     "Explore movies with similar rating patterns or get "
     "recommendations based on a user's rating history."
